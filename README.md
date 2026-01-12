@@ -1,31 +1,95 @@
-# Visual Matrica
+# VISUAL_MATRICA
 
-Visual Matrica is a Python desktop application designed for visualizing and experimenting with mathematical concepts such as matrices, binary numbers, and basic algorithms through an interactive graphical interface.
+VISUAL_MATRICA is a Python-based desktop application designed to **visualize mathematical concepts, algorithms, and data structures** through an interactive graphical interface.
 
-## Features
-- Matrix visualization and operations
-- Binary number visualization
-- Algorithm and math concept exploration
-- Modular project structure for easy extension
-- Graphical user interface (GUI)
-- Application packaged and distributed as a Windows EXE
+The project focuses on **clear structure, modular design, and educational visualization**, aiming to make abstract concepts easier to understand through visuals.
 
-## Project Structure
-- `main.py` – application entry point
-- `visual_gui.py`, `app_ctk.py` – GUI logic
-- `matrix_visualizer.py`, `binary_visualizer.py`, `sort_visualizer.py` – visualization modules
-- `math/`, `basics/`, `advanced_math/` – categorized math and programming concepts
-- `build/`, `dist/` – build output (generated)
-- `.spec` – PyInstaller configuration
+---
 
-## Technologies
-- Python
-- CustomTkinter / Tkinter (GUI)
-- PyInstaller (EXE packaging)
+## 🎯 Purpose of the project
 
-## Usage
-The application is designed as a learning and visualization tool.  
-It can be run from source using Python or distributed as a standalone Windows EXE.
+This project was created as a **learning and practice tool** to:
 
-## Notes
-This project was developed as a practical application of programming, algorithms, and mathematical concepts, with a focus on clean structure and visual representation.
+- improve Python programming skills  
+- design modular and scalable applications  
+- visualize algorithms and matrix operations  
+- build and package a desktop GUI application  
+- connect mathematics, logic, and programming in a practical way  
+
+---
+
+## 🧠 Key features
+
+- Visual representation of **matrices**
+- Algorithm visualization (sorting, binary representation, etc.)
+- Modular loaders for different domains (basics, advanced math, advanced programming)
+- Educational structure with lessons and examples
+- GUI-based interaction (desktop application)
+- Packaged as a standalone **Windows EXE** using PyInstaller
+
+---
+
+## 🛠 Technologies used
+
+- **Python**
+- **Tkinter / CustomTkinter** (GUI)
+- **PyInstaller** (EXE packaging)
+- Modular Python architecture
+- Object-oriented design principles
+
+---
+
+## ▶️ How to run the project
+
+### Option 1 – Run from source
+```bash
+git clone https://github.com/StjepanVelc/VISUAL_MATRICA.git
+cd VISUAL_MATRICA
+python main.py
+
+### Option 2 – EXE version
+The application is also available as a standalone executable, built using PyInstaller.
+
+📁 Project structure (simplified)
+VISUAL_MATRICA/
+│── basics/
+│── advanced_math/
+│── advanced_prog/
+│── math/
+│── lessons/
+│── main.py
+│── visual_gui.py
+│── matrix_visualizer.py
+│── sort_visualizer.py
+│── binary_visualizer.py
+│── README.md
+Each module is separated to keep the project clean, readable, and extensible.
+
+📚 What I learned
+
+Designing modular Python applications
+
+Connecting logic, mathematics, and visualization
+
+GUI application structure and user interaction
+
+Packaging Python applications into EXE files
+
+Writing cleaner, more maintainable code
+
+🚀 Future improvements
+
+Additional algorithm visualizations
+
+Improved UI/UX
+
+Cross-platform packaging
+
+Expanded lesson system
+
+👤 Author
+
+Stjepan Velc
+GitHub: https://github.com/StjepanVelc
+
+LinkedIn: https://www.linkedin.com/in/stjepanvelc
