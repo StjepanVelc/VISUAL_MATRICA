@@ -1,0 +1,158 @@
+NASLOV: IF / ELIF / ELSE
+
+IF, ELIF i ELSE strukture omogućavaju programu da donosi odluke.
+Umjesto da se kod izvršava linearno, program može provjeriti uvjete
+i prema tome izabrati različite blokove koda.
+
+Ovo je temelj svake logike u programiranju: provjere, grananja, validacije,
+prepoznavanje stanja, greške, odluke, tok algoritma – sve se bazira na ovim strukturama.
+
+================================================================
+1. IF – osnovna provjera
+================================================================
+
+Sintaksa:
+if uvjet:
+    blok koda
+
+Uvjet mora biti izraz koji vraća True ili False.
+Ako je uvjet True → izvršava se blok koda.
+Ako je False → preskače se.
+
+Primjer:
+x = 10
+if x > 0:
+    print("Pozitivan broj")
+
+U slučaju da je uvjet pogrešan, blok se ne izvršava.
+
+================================================================
+2. ELIF – dodatne provjere
+================================================================
+
+ELIF znači “else if” – ako prvi uvjet nije ispunjen, provjerava se sljedeći.
+
+Sintaksa:
+if uvjet1:
+    blok1
+elif uvjet2:
+    blok2
+elif uvjet3:
+    blok3
+...
+
+Samo prvi tačan uvjet se izvršava – ostali se preskaču.
+
+Primjer:
+x = 10
+
+if x > 0:
+    print("Pozitivan")
+elif x == 0:
+    print("Nula")
+elif x < 0:
+    print("Negativan")
+
+Ovdje je x > 0 → True, pa se odmah ispisuje “Pozitivan”.
+Ostali elif uvjeti se više ne provjeravaju.
+
+================================================================
+3. ELSE – zadnja opcija
+================================================================
+
+ELSE se izvršava ako NIJEDAN prethodni uvjet nije istinit.
+
+Sintaksa:
+if uvjet:
+    blok
+else:
+    drugi_blok
+
+Primjer:
+boja = "crvena"
+
+if boja == "plava":
+    print("Boja je plava")
+else:
+    print("Boja nije plava")
+
+Else ne prima uvjet — on jednostavno hvata sve ostalo.
+
+================================================================
+4. UGNJEŽĐENE IF STRUKTURE
+================================================================
+
+IF se može ugnijezditi (staviti jedan IF unutar drugog).
+
+Primjer:
+godine = 20
+aktivnost = "student"
+
+if godine >= 18:
+    if aktivnost == "student":
+        print("Punoljetni student")
+    else:
+        print("Punoljetna osoba")
+else:
+    print("Maloljetna osoba")
+
+U praksi je bolje koristiti elif kada je moguće, radi preglednosti.
+
+================================================================
+5. LOGIČKI OPERATORI U UVJETIMA (and, or, not)
+================================================================
+
+Često se radi složenija provjera, npr. više uvjeta odjednom.
+
+Primjeri:
+if x > 0 and x < 10:
+    print("Broj je između 1 i 9")
+
+if boja == "crvena" or boja == "plava":
+    print("Dozvoljena boja")
+
+if not aktivan:
+    print("Korisnik nije aktivan")
+
+Ovo spada u logičku kontrolu toka, veoma bitan dio programiranja.
+
+================================================================
+6. TIPIČNE GREŠKE I KAKO IH IZBJEĆI
+================================================================
+
+• zaboravljeni dvotačka ":" nakon if/elif/else
+• pogrešno uvučeni blokovi (indentacija)
+• korištenje "=" umjesto "==" u uvjetu
+• elif stavljen ispod else – to je sintaksna greška
+• previše ugniježđenih if-ova – težak za čitanje
+
+Primjeri lošeg koda:
+if x = 10:     # greška – jedan znak '=' je dodjela, ne usporedba
+
+Primjer ispravnog:
+if x == 10:
+
+================================================================
+7. KOMPLETAN PRIMJER SVEGA
+================================================================
+
+broj = int(input("Unesi broj: "))
+
+if broj > 0:
+    print("Pozitivan")
+elif broj == 0:
+    print("Nula")
+else:
+    print("Negativan")
+
+================================================================
+SAŽETAK
+================================================================
+
+• if → provjerava prvi uvjet  
+• elif → dodaje dodatne uvjete  
+• else → izvršava se ako nijedan uvjet nije istinit  
+• koristi logičke operatore (and/or/not) za složenije provjere  
+• osnova je za donošenje odluka u programu i kontrolu toka  
+
+IF/ELIF/ELSE je ključni mehanizam za reakciju programa na različite situacije.

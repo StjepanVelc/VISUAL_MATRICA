@@ -1,0 +1,202 @@
+Skup možemo shvatiti kao bilo kakvu kolekciju različitih objekata. Članove koji tvore skup zovemo elementima skupa.
+
+-------------------------------------------------
+Detaljne definicije
+
+PRIRODNI BROJEVI -  su oni brojevi do kojih možemo doći kada krenemo brojati od 1 na dalje, dakle 1, 2, 3, 4, ...
+CIJELI BROJEVI - su svi prirodni brojevi, nula i svi prirodni brojevi s minusom ispred.
+RACIONALNI BROJEVI - su oni brojevi koje možemo zapisati u obliku razlomka.
+IRACIONALNI BROJEVI - su oni brojevi koji imaju beskonačan neperiodični decimalni zapis, 
+tj. oni brojevi koje ne možemo napisati kao razlomak.
+REALNI BROJEVI - su oni brojevi koji su ili racionalni ili iracionalni.
+--------------------------------------------------
+SAŽETAK (kratke definicije)
+
+ℕ – skup prirodnih brojeva
+    ℕ = {1,2,3,4,...}
+
+ℤ – cijeli brojevi
+    ℤ = {...,-3,-2,-1,0,1,2,3,...}
+
+ℚ – racionalni brojevi
+    ℚ = {a/b | a,b ∈ ℤ, b ≠ 0}
+
+I – iracionalni brojevi
+    I = ℝ \ ℚ
+
+ℝ – realni brojevi
+    ℝ = ℚ ∪ I
+
+Računske operacije:
+
+Kažemo da je skup A podskup skupa B ako je svaki element skupa A ujedno i element skupa B.  
+Pišemo: A ⊆ B
+----------------------------------------------------------
+Primjer:
+A = {1,2}
+B = {1,2,3,4}
+
+Onda je A ⊆ B
+
+----------------------------------------------------------
+Negativni primjer:
+C = {5,6}
+C ⊄ B  (C nije podskup B jer elementi nisu u B)
+----------------------------------------------------------
+
+A ∪ B – unija skupova (svi elementi iz A i B)
+A ∩ B – presjek (samo zajednički elementi)
+A \ B – razlika skupova (elementi u A koji nisu u B)
+
+---------------------------------------------------------------------------------------------------------------------
+
+                                        Prosti i složeni brojevi
+
+Prirodne brojeve možemo podijeliti na proste i složene.
+
+Prosti brojevi
+
+Prosti brojevi su oni brojevi koji su djeljivi samo s 1 i sa samim sobom.
+Imaju tačno dva djelitelja.
+
+Primjeri prostih brojeva:
+2, 3, 5, 7, 11, 13, 17, 19, …
+----------------------------------------------------------------------------------------------------------------------
+                                        Složeni brojevi
+
+Složeni brojevi su oni koji nisu prosti, odnosno brojevi koji imaju više od dva djelitelja.
+
+Primjeri složenih brojeva:
+4, 6, 8, 9, 10, 12, …
+-------------------------------------------------------------
+Poseban slučaj
+
+Broj 1 nije ni prost ni složen.
+------------------------------------------------------------------------------------------------------------------------
+                                        Najveći zajednički djelitelj (NZD)
+
+Najveći zajednički djelitelj brojeva a i b, označava se kao:
+
+nzd(a, b)
+
+To je najveći broj koji je djelitelj i broja a i broja b.
+
+Kako ga izračunati?
+
+NZD dvaju brojeva dobijemo tako da oba broja istodobno dijelimo zajedničkim prostim djeliteljima dokle god je to moguće.
+
+Kada više nema zajedničkih faktora → postupak je gotov.
+
+Umnožak dobivenih zajedničkih faktora = NZD.
+--------------------------------------------------------------------------------------------------------------------------
+                                        Najmanji zajednički višekratnik (NZV)
+
+Najmanji zajednički višekratnik brojeva a i b, označava se kao:
+
+nzv(a, b)
+
+To je najmanji broj koji je višekratnik i broja a i broja b.
+
+Kako ga izračunati?
+
+Dijelimo oba broja zajedničkim prostim djeliteljima dok je to moguće.
+
+Zatim svaki broj rastavljamo posebno sve dok ne dobijemo 1.
+
+Umnožak svih dobivenih faktora = NZV.
+---------------------------------------------------------------------------------------------------------------------------
+                                                Dijeljenje s ostatkom
+
+Teorem o dijeljenju s ostatkom:
+Za svaki prirodan broj a i cijeli broj b, postoje jedinstveni cijeli brojevi q (kvocijent) i r (ostatak) takvi da vrijedi:
+
+b = q·a + r,
+gdje je 0 ≤ r < a.
+
+q je najveći cijeli dio broja b / a,
+
+r je ostatak pri dijeljenju.
+-----------------------------------------------------------------
+Primjer:
+
+17 = 3·5 + 2
+q = 3
+r = 2
+--------------------------------------------------------------------------------------------------------------------------------
+                                                Zapis racionalnih brojeva
+
+Racionalni brojevi su oni koje možemo zapisati u obliku razlomka:
+
+m/n, gdje su m i n cijeli brojevi, n ≠ 0.
+
+Takav zapis zove se razlomački zapis.
+-----------------------------------------------------------------
+Ako izračunamo m ÷ n, dobit ćemo decimalni zapis, koji može biti:
+1) Konačni decimalni zapis
+
+Primjer:
+
+1.235
+-----------------------------------------------------------
+2) Periodični decimalni zapis
+
+Primjer:
+
+1.235235235...
+= 1.\overline{235}
+
+
+(235 se ponavlja)
+-------------------------------------------------------------
+3) Mješovito periodični decimalni zapis
+
+Primjer:
+
+1.235353535...
+= 1.2\overline{35}
+
+
+(2 se ne ponavlja, 35 se ponavlja)
+--------------------------------------------------------------------------------------------------------------------------------
+                                                Pretvaranje decimalnog zapisa u razlomak
+1. Konačan decimalni zapis → razlomak
+
+Pravila:
+
+u brojnik upišemo broj bez decimalne točke
+
+u nazivnik stavimo 1 i dodamo onoliko nula koliko decimalnih mjesta ima
+--------------------------------------------------------------------------
+Primjer:
+
+1.235 = 1235 / 1000
+
+2. Periodični zapis → razlomak
+
+U brojnik upišemo cijeli broj bez decimalne točke.
+
+Oduzmemo broj koji predstavlja neponavljajući dio.
+
+U nazivnik stavimo 9 onoliko puta koliko znamenki se ponavlja.
+-----------------------------------------------------------------------------
+Primjer:
+
+1.\overline{23}
+Brojnik: 123 − 1 = 122
+Nazivnik: 99
+→ 122/99
+----------------------------------------------------------------------------
+3. Mješovito periodični zapis → razlomak
+
+Postupak je isti kao kod periodičnog, ali nazivnik ima:
+
+najprije 9 onoliko koliko ima ponavljajućih znamenki
+
+zatim 0 onoliko koliko ima neponavljajućih znamenki nakon decimalne točke
+----------------------------------------------------------------------------
+Primjer:
+
+1.2\overline{35}
+Brojnik: 1235 − 12 = 1223
+Nazivnik: 990 (dvije ponavljajuće znamenke → 99, jedna neponavljajuća → 0)
+→ 1223 / 990

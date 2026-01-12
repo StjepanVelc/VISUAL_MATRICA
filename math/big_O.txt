@@ -1,0 +1,60 @@
+BIG O NOTACIJA
+
+Big O (Veliko O) je matematički jezik koji koristimo u programiranju
+da bismo opisali koliko se neki algoritam usporava kako se povećava
+količina podataka (n).
+
+Ne mjeri stvarno vrijeme u sekundama, nego govori:
+"Što se događa s algoritmom kada mu damo puno više podataka?"
+
+Drugim riječima:
+Big O mjeri SKALIRANJE algoritma.
+
+-----------------------------------------------------
+
+ZAŠTO JE BITNO?
+
+Dvije verzije koda mogu raditi istu stvar, ali jedna može biti
+deset, stotinu ili hiljadu puta brža kada radi s velikim n.
+
+Big O nam pomaže da izaberemo algoritam koji najbolje podnosi rast podataka.
+
+-----------------------------------------------------
+
+NAJČEŠĆE SLOŽENOSTI (od najbrže do najsporije)
+
+O(1) – KONSTANTNA
+Vrijeme izvršavanja je uvijek isto, bez obzira na n.
+Primjer: pristup elementu u listi po indeksu.
+
+O(log n) – LOGARITAMSKA
+Vrijeme raste vrlo sporo. Jako učinkovito.
+Primjer: binarno pretraživanje.
+
+O(n) – LINEARNA
+Vrijeme raste proporcionalno veličini ulaza.
+Ako udvostručiš podatke → udvostruči se i vrijeme.
+
+O(n log n) – LOG-LINEARNA
+Vrlo učinkovito za sortiranje.
+Primjeri: Merge Sort, Quick Sort.
+
+O(n²) – KVADRATNA
+Vrijeme brzo raste. Loše za velike skupove.
+Primjer: dvostruke ugniježđene petlje.
+
+O(2ⁿ) – EKSPONENCIJALNA
+Vrijeme raste eksplozivno. Neupotrebljivo za velike ulaze.
+Primjer: brute-force rješavanje teških kombinatornih problema.
+
+-----------------------------------------------------
+
+SAŽETAK
+
+• Big O mjeri kako algoritam "skalira" kad raste količina podataka.
+• Što je Big O manji → algoritam je efikasniji.
+• Teži se: O(1), O(log n), O(n), O(n log n)
+• Izbjegava se: O(n²), O(2ⁿ)
+
+Cilj programera:
+Pisati algoritme koji ostaju brzi i kada se podaci povećaju.

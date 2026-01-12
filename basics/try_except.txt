@@ -1,0 +1,124 @@
+NASLOV: TRY / EXCEPT
+
+Try/Except blok u Pythonu služi za hvatanje i obradu grešaka koje se mogu pojaviti tokom izvođenja programa.
+Umjesto da program pukne i prikaže ružnu sistemsku grešku, možemo “uhvatiti” problem i elegantno reagovati.
+
+Ovo je posebno važno kod unosa podataka, dijeljenja, rada s datotekama, API poziva, baze podataka itd.
+
+================================================================
+1. OSNOVNA IDEJA
+================================================================
+
+try:
+    # kod koji može izazvati grešku
+except:
+    # kod koji se izvršava AKO dođe do greške
+
+Python na ovaj način čuva stabilnost programa.
+Ako se desi greška u try bloku, ostatak se preskače i prelazi u odgovarajući except.
+
+================================================================
+2. HVATANJE KONKRETNIH GREŠAKA
+================================================================
+
+Python ima stotine različitih tipova error-a.
+Najčešći su:
+
+ValueError          → kada se unos ne može pretvoriti u broj
+ZeroDivisionError   → dijeljenje s nulom
+FileNotFoundError   → datoteka ne postoji
+TypeError           → radimo operaciju nad pogrešnim tipom
+IndexError          → lista indeks izvan opsega
+
+Primjer:
+
+try:
+    x = int(input("Unesi broj: "))
+    print(10 / x)
+except ZeroDivisionError:
+    print("Dijeljenje s nulom nije dozvoljeno!")
+except ValueError:
+    print("Unos mora biti broj!")
+
+Ovo je najbolja praksa: hvata se tačno ona greška koja se očekuje.
+
+================================================================
+3. KORIŠTENJE finally BLOKA
+================================================================
+
+finally se izvodi UVIJEK → bez obzira je li bilo greške ili ne.
+
+try:
+    # rizičan kod
+except:
+    # obrada greške
+finally:
+    print("Ovaj dio se izvršava uvijek.")
+
+Ovo se koristi za:
+- zatvaranje datoteka
+- zatvaranje konekcija na bazu
+- oslobađanje resursa
+- čišćenje memorije
+
+================================================================
+4. else BLOK (često zapostavljen)
+================================================================
+
+else se izvršava samo ako **nije bilo greške**.
+
+try:
+    x = 5
+except:
+    print("Greška!")
+else:
+    print("Sve prošlo bez problema.")
+
+Ovo je korisno kada želiš odvojiti “uspješan kod” od onog gdje je došlo do greške.
+
+================================================================
+5. UHVAĆANJE VIŠE GREŠAKA U JEDNOM except-u
+================================================================
+
+except (ValueError, TypeError):
+    print("Neispravan unos!")
+
+Ovo je praktično kada različite greške imaju isto rješenje.
+
+================================================================
+6. GENERALNI except (koristi se samo kad je potrebno)
+================================================================
+
+except Exception as e:
+    print("Desila se greška:", e)
+
+Ovo hvata SVAKU grešku.
+Može biti korisno, ali se ne preporučuje u svakom slučaju,
+jer skriva konkretne logičke probleme.
+
+================================================================
+7. PRAKTIČAN PRIMJER SA SVIM BLOKOVIMA
+================================================================
+
+try:
+    x = int(input("Unesi broj: "))
+    rezultat = 10 / x
+except ZeroDivisionError:
+    print("Dijeljenje s nulom nije dozvoljeno!")
+except ValueError:
+    print("Unos mora biti broj!")
+else:
+    print("Rezultat je:", rezultat)
+finally:
+    print("Gotovo.")
+
+================================================================
+SAŽETAK
+================================================================
+
+• try = dio koda koji može izazvati grešku  
+• except = hvata i obrađuje greške  
+• else = izvršava se samo ako nije bilo greške  
+• finally = izvršava se uvijek (čišćenje resursa)  
+
+Try/Except čini programe stabilnijima, sigurnijima i otpornijima na loš unos ili neočekivane situacije.

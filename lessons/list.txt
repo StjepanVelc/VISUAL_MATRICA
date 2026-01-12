@@ -1,0 +1,85 @@
+LISTE (LIST)
+
+Lista je uređena kolekcija elemenata.
+Elementi u listi imaju svoj indeks i svaki element se može mijenjati.
+
+Primjer liste:
+[10, 20, 30, 40]
+
+Indeksi:
+0 → 10
+1 → 20
+2 → 30
+3 → 40
+
+-----------------------------------------------------
+
+ZA ŠTA SE KORISTI LISTA?
+
+Liste nam omogućavaju:
+• dodavanje elemenata
+• brisanje elemenata
+• izmjenu elemenata
+• sortiranje
+• pretraživanje
+• iteriranje (prolazak kroz elemente)
+
+U Pythonu se liste koriste u gotovo svakom programu.
+
+-----------------------------------------------------
+
+OSNOVNE OPERACIJE (Python)
+
+Dodavanje:
+lista.append(x)
+
+Umetanje na poziciju:
+lista.insert(i, x)
+
+Brisanje:
+lista.remove(x)
+lista.pop(i)
+
+Provjera:
+x in lista
+
+Dužina liste:
+len(lista)
+
+-----------------------------------------------------
+
+ANIMACIJA LISTE (tvoja Toolbox funkcija)
+
+Animacija prikazuje kako lista izgleda dok:
+• dodajemo elemente
+• brišemo elemente
+• mijenjamo vrijednosti
+• prolazimo kroz elemente
+
+To pomaže korisniku da vizualno shvati kako liste rade
+i kako algoritmi manipulišu nizovima.
+
+-----------------------------------------------------
+
+ZAŠTO SU LISTE VAŽNE?
+
+Liste su temelj struktura podataka.
+Na njima se grade:
+• stack (stek)
+• queue (red)
+• linked list (povezana lista)
+• hash tablica
+• grafovi
+• algoritmi pretraživanja i sortiranja
+
+Razumjeti liste znači razumjeti 50% programiranja.
+
+-----------------------------------------------------
+
+SAŽETAK
+
+• Lista = uređena kolekcija elemenata
+• Svaki element ima indeks
+• Elementi se mogu mijenjati
+• Liste su dinamične (mogu rasti i smanjivati se)
+• Koriste se u svim vrstama algoritama

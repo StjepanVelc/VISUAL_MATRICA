@@ -1,0 +1,128 @@
+NASLOV: Varijable
+
+Varijabla je naziv (etiketa) za neku vrijednost koja se čuva u memoriji programa.
+Možemo je zamišljati kao kutiju na koju stavimo ime, a unutra spremimo podatak.
+
+Primjer dodjele:
+x = 10
+ime = "Ana"
+pi = 3.14
+
+Python koristi dinamičko tipiziranje:
+– ne treba unaprijed navesti tip podatka
+– tip se automatski određuje prema vrijednosti
+
+------------------------------------------------------------
+1. Kako varijable rade
+------------------------------------------------------------
+
+Kada napišeš:
+broj = 25
+
+Python napravi dvije stvari:
+• kreira objekt (vrijednost 25)
+• ime „broj“ pokazuje na taj objekt
+
+Ako poslije napišeš:
+broj = 40
+
+Ime „broj“ više ne pokazuje na 25, nego sada pokazuje na 40.
+Stara vrijednost se briše ako je niko ne koristi.
+
+------------------------------------------------------------
+2. Osnovni tipovi podataka
+------------------------------------------------------------
+
+Python varijable mogu čuvati bilo koji tip:
+
+int    – cijeli broj (npr. 5, -20, 1000)
+float  – decimalni broj (3.14, -0.5)
+str    – tekst ("hello", "Python")
+bool   – logička vrijednost (True, False)
+list   – lista elemenata ([1, 2, 3], ["a", "b"])
+tuple  – nepromjenjivi niz (1, 2, 3)
+dict   – rječnik { "ime": "Marko", "godine": 25 }
+set    – skup jedinstvenih vrijednosti
+
+Primjeri:
+a = 10
+b = 3.14
+c = "tekst"
+d = True
+e = [1, 2, 3]
+f = {"grad": "Mostar", "temp": 12}
+
+------------------------------------------------------------
+3. Promjena vrijednosti varijable
+------------------------------------------------------------
+
+Varijabla se može mijenjati tokom programa:
+
+rezultat = 10
+rezultat = rezultat + 5   # sada je 15
+
+Python omogućava i kraći zapis:
+rezultat += 5
+
+Varijabla može čak promijeniti tip:
+x = 10
+x = "deset"    # sada više nije broj
+
+------------------------------------------------------------
+4. Pravila imenovanja varijabli
+------------------------------------------------------------
+
+Ispravna imena:
+ime, broj1, _privatno, korisnik_baza, ukupnaCijena
+
+Neispravna:
+1ime      (ne smije početi brojem)
+cijena-kn   (crtica nije dozvoljena)
+class       (rezervisana riječ)
+
+Preporuka:
+• koristiti mala slova
+• riječi razdvajati donjom crtom (snake_case)
+• ime treba opisivati svrhu varijable
+
+Primjeri dobrih imena:
+broj_studenata = 25
+trenutna_temp = 18.7
+ulazni_tekst = input("Unesi tekst: ")
+
+------------------------------------------------------------
+5. Dinamičko dodjeljivanje vrijednosti
+------------------------------------------------------------
+
+Python dozvoljava da se varijabla popuni onim što funkcija vrati.
+
+primjer:
+unos = input("Unesi ime: ")
+duzina = len(unos)
+
+print(f"Ime ima {duzina} slova.")
+
+U jednoj liniji možemo koristiti i više varijabli:
+a, b, c = 1, 2, 3
+
+------------------------------------------------------------
+6. Specijalna vrijednost: None
+------------------------------------------------------------
+
+None znači „nema vrijednost“.
+Često se koristi kada želimo označiti prazno stanje.
+
+primjer:
+rezultat = None
+if neki_uslov:
+    rezultat = 42
+
+------------------------------------------------------------
+SAŽETAK
+------------------------------------------------------------
+
+• varijabla čuva neku vrijednost u memoriji
+• Python automatski određuje tip podatka (dinamička tipizacija)
+• varijabla se može promijeniti u bilo kojem trenutku
+• imena varijabli treba pisati jasno i čitljivo (snake_case)
+• None označava praznu vrijednost

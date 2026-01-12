@@ -1,0 +1,69 @@
+NASLOV: Uvod u Derivacije (Napredna Matematika)
+
+Derivacija mjeri promjenu.
+To je jedan od centralnih pojmova u analizi, fizici, ekonomiji i računarskim naukama.
+
+Ako funkcija opisuje neko kretanje, temperatura, pritisak ili rast,
+onda derivacija opisuje:
+"Koliko se to brzo mijenja u datom trenutku?"
+
+---------------------------------------------
+INTUICIJA
+---------------------------------------------
+
+Ako auto pređe 100 km za 2 sata,
+prosječna brzina je 50 km/h.
+
+Ali derivacija daje TRENUTNU brzinu.
+
+Matematički:
+derivacija = nagib tangente funkcije u jednoj tački.
+
+---------------------------------------------
+FORMALNA DEFINICIJA
+---------------------------------------------
+
+f'(x) = lim (h → 0)  [ f(x + h) − f(x) ] / h
+
+Ovaj izraz predstavlja promjenu funkcije
+na sve manjem i manjem intervalu.
+
+---------------------------------------------
+OSNOVNE DERIVACIJE
+---------------------------------------------
+
+1) (xⁿ)' = n·xⁿ⁻¹  
+2) (sin x)' = cos x  
+3) (cos x)' = −sin x  
+4) (eˣ)' = eˣ  
+5) (ln x)' = 1/x  
+
+---------------------------------------------
+PRIMJER
+---------------------------------------------
+
+Ako je f(x) = 3x²,
+onda je f'(x) = 6x.
+
+Za x = 5,
+trenutna brzina promjene je 30.
+
+---------------------------------------------
+ZAŠTO JE BITNO?
+---------------------------------------------
+
+Derivacije stoje iza:
+- neuronskih mreža (backpropagation)
+- fizike (brzina, ubrzanje)
+- optimizacije (minimumi i maksimumi)
+- ekonomije (marginalni troškovi)
+- kompjuterske grafike
+
+Bez derivacija, većina moderne tehnologije ne bi postojala.
+
+---------------------------------------------
+Dalje možeš dodati:
+- parcijalne derivacije
+- diferencijalne jednačine
+- gradient descent
+- integrali (kao suprotna operacija)

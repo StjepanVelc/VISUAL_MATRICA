@@ -1,0 +1,121 @@
+LOGIKA I OPERATORI
+
+Logički operatori koriste se u programiranju, elektronici i matematici
+da bismo odlučili je li neka tvrdnja istinita ili lažna (True ili False).
+
+Osnovni logički operatori su:
+AND, OR, NOT, XOR
+
+-----------------------------------------------------
+
+AND (logičko I)
+
+Rezultat je True samo ako su oba uvjeta True.
+
+Primjeri:
+True AND True = True
+True AND False = False
+False AND False = False
+
+Objašnjenje:
+"Za AND oba uvjeta moraju biti istinita."
+
+Praktični primjer:
+imam_kartu AND imam_mjesto → mogu ući u kino
+
+-----------------------------------------------------
+
+OR (logičko ILI)
+
+Rezultat je True ako je barem jedan uvjet True.
+
+Primjeri:
+True OR False = True
+False OR False = False
+True OR True = True
+
+Objašnjenje:
+"Dovoljno je da je jedan uvjet istinit."
+
+Praktični primjer:
+imam_keš OR imam_karticu → mogu platiti račun
+
+-----------------------------------------------------
+
+NOT (negacija)
+
+NOT mijenja logičku vrijednost.
+True postaje False, False postaje True.
+
+Primjeri:
+NOT True = False
+NOT False = True
+
+Praktični primjer:
+NOT kiša → lijepo vrijeme
+
+-----------------------------------------------------
+
+XOR (isključivo ili)
+
+XOR je True samo kad je tačno jedan uvjet True,
+a drugi False.
+
+Primjeri:
+True XOR False = True
+True XOR True = False
+False XOR False = False
+
+Objašnjenje:
+"Tačno jedan uvjet mora biti istinit."
+
+Praktični primjer:
+auto_na_stražnjem_pogonu XOR auto_na_prednjem_pogonu → auto ima jedan pogon, ne oba
+
+-----------------------------------------------------
+
+LOGIČKE TABLICE (Truth tables)
+
+AND:
+A   B   A AND B
+1   1      1
+1   0      0
+0   1      0
+0   0      0
+
+OR:
+A   B   A OR B
+1   1      1
+1   0      1
+0   1      1
+0   0      0
+
+XOR:
+A   B   A XOR B
+1   1      0
+1   0      1
+0   1      1
+0   0      0
+
+-----------------------------------------------------
+
+KORIŠTENJE U PROGRAMIRANJU
+
+U Pythonu:
+AND → and
+OR → or
+NOT → not
+
+Primjer:
+if god >= 18 and drzavljanstvo == True:
+    print("Može glasati")
+
+-----------------------------------------------------
+
+SAŽETAK
+
+• AND – oba uvjeta moraju biti istinita  
+• OR – dovoljan jedan istinit uvjet  
+• NOT – negacija vrijednosti  
+• XOR – tačno jedan istinit uvjet  
+• Koriste se u matematici, elektronici, računarstvu i programiranju

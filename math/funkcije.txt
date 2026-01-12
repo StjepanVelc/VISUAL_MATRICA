@@ -1,0 +1,102 @@
+FUNKCIJE
+
+Funkcija je preslikavanje elemenata iz jednog skupa u drugi.
+Kažemo da funkcija "svakom elementu iz skupa A pridružuje tačno jedan element iz skupa B".
+
+Zapis:
+f : A → B
+
+• A – domena (skup iz kojeg ulaze vrijednosti)
+• B – kodomena (skup u koji funkcija preslikava)
+• f(a) – vrijednost funkcije za element a
+
+Primjer:
+Ako definiramo funkciju f(x) = x + 2
+i domena je A = {1, 2, 3}
+
+onda je:
+f(1) = 3
+f(2) = 4
+f(3) = 5
+
+To znači: svaki element iz A preslikan je u neki element skupa B.
+
+-----------------------------------------------------
+
+INJEKTIVNA FUNKCIJA (1–1 funkcija)
+
+Funkcija je injektivna ako različiti elementi iz A idu u različite elemente u B.
+
+Jednostavno rečeno:
+"Nema dva različita ulaza koja daju isti izlaz."
+
+Primjer:
+f(x) = x + 1
+(za svaki x dobiješ jedinstvenu vrijednost)
+
+Ne-injektivan primjer:
+f(x) = x²
+jer f(2) = 4 i f(-2) = 4 → dva ulaza, isti izlaz.
+
+-----------------------------------------------------
+
+SURJEKTIVNA FUNKCIJA (na funkcija)
+
+Funkcija je surjektivna ako SVI elementi iz B imaju barem jedan preimage u A.
+
+Jednostavno:
+"Svaka vrijednost u B je pogođena funkcijom."
+
+Primjer:
+Ako je B = ℝ (svi realni brojevi),
+f(x) = 2x – 1 je surjektivna, jer za svaki broj y u B postoji neki x tako da je y = 2x – 1.
+
+Ne-surjektivan primjer:
+f(x) = x² nije surjektivna na ℝ,
+jer ne možeš dobiti negativne brojeve.
+
+-----------------------------------------------------
+
+BIJEKTIVNA FUNKCIJA (injektivna + surjektivna)
+
+Bijektivna funkcija je savršeno preslikavanje.
+Vrijedi:
+
+• svaki element iz A ide u jedinstven element u B (injektivna)
+• svaki element iz B ima preimage iz A (surjektivna)
+
+Jednostavno:
+"Jedan na jedan i pokriva sve."
+
+Primjer:
+f(x) = x + 3 je bijektivna na ℝ,
+jer:
+→ različiti ulazi daju različite izlaze (injektivnost)
+→ svaki realan broj se može dobiti (surjektivnost)
+
+-----------------------------------------------------
+
+GRAF FUNKCIJE (jednostavno objašnjenje)
+
+Graf funkcije je skup svih parova (x, f(x)).
+
+Ako nacrtaš funkciju,
+x osi čitaš ulaze,
+y osi čitaš izlaze.
+
+Primjer:
+f(x) = x + 2 → pravac
+f(x) = x² → parabola
+
+-----------------------------------------------------
+
+SAŽETAK
+
+• Funkcija f : A → B  
+  preslikava svaki element iz A u tačno jedan element iz B.
+
+• Injektivna – nema ponavljanja izlaza  
+• Surjektivna – svi elementi B su pogođeni  
+• Bijektivna – i injektivna i surjektivna
+
+• f(x) zapisujemo kao "vrijednost funkcije f za x"

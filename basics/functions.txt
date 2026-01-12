@@ -1,0 +1,109 @@
+NASLOV: Funkcije (def)
+
+Funkcija je organizovan blok koda koji izvršava određeni zadatak.
+Ona omogućava da se logika ponovo koristi, da se kod skrati
+i da program bude organizovaniji.
+
+------------------------------------------------------------
+1. DEFINISANJE FUNKCIJE
+------------------------------------------------------------
+
+Sintaksa:
+def ime_funkcije(parametri):
+    # blok koda
+    return vrijednost   # opcionalno
+
+Primjer:
+def pozdrav(ime):
+    print("Pozdrav,", ime)
+
+pozdrav("Marko")
+
+
+------------------------------------------------------------
+2. FUNKCIJE SA POVRATNOM VRIJEDNOŠĆU (return)
+------------------------------------------------------------
+
+Funkcija može vratiti rezultat, npr. zbroj dva broja.
+
+Primjer:
+def zbroj(a, b):
+    return a + b
+
+rezultat = zbroj(5, 3)
+print(rezultat)
+
+
+------------------------------------------------------------
+3. DEFAULT VRIJEDNOST PARAMETRA
+------------------------------------------------------------
+
+Ako parametar nije naveden, koristi se predefinirana vrijednost.
+
+Primjer:
+def predstavi(ime, grad="Mostar"):
+    print(f"{ime} iz grada {grad}")
+
+predstavi("Ana")
+predstavi("Ivan", "Sarajevo")
+
+
+------------------------------------------------------------
+4. VIŠE ARGUMENATA (*args)
+------------------------------------------------------------
+
+args omogućava primanje neograničenog broja argumenata.
+
+Primjer:
+def suma(*brojevi):
+    total = 0
+    for n in brojevi:
+        total += n
+    return total
+
+print(suma(1, 2, 3, 4))
+
+
+------------------------------------------------------------
+5. KLJUČNI ARGUMENTI (**kwargs)
+------------------------------------------------------------
+
+kwargs prima imenovane argumente kao rječnik.
+
+Primjer:
+def ispisi_info(**podaci):
+    for kljuc, vrijednost in podaci.items():
+        print(kljuc, "→", vrijednost)
+
+ispisi_info(ime="Ana", godine=25, grad="Mostar")
+
+
+------------------------------------------------------------
+6. FUNKCIJE bez parametara
+------------------------------------------------------------
+
+Primjer:
+def info():
+    print("Ovo je informativna funkcija.")
+
+
+------------------------------------------------------------
+7. ANONIMNE FUNKCIJE (lambda)
+------------------------------------------------------------
+
+Kratke, jednolinijske funkcije.
+
+Primjer:
+kvadrat = lambda x: x * x
+print(kvadrat(5))
+
+
+------------------------------------------------------------
+SAŽETAK:
+• funkcija = blok koda
+• definira se ključnom riječju def
+• može imati parametre
+• može imati return (ali ne mora)
+• *args = neograničen broj pozicionih argumenata
+• **kwargs = neograničen broj imenovanih argumenata
+• lambda = kratka forma funkcije

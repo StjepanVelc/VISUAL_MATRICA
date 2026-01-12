@@ -1,0 +1,140 @@
+NASLOV: Petlje (for, while)
+
+Petlje omogućavaju ponavljanje određenog dijela koda više puta.
+Bez petlji, morali bismo ručno pisati iste naredbe iznova, što je nepraktično i neefikasno.
+
+Python ima dvije osnovne vrste petlji:
+1) for petlja – prolazi kroz kolekciju elemenata
+2) while petlja – ponavlja dok je uvjet True
+
+================================================================
+1. FOR PETLJA – ITERACIJA KROZ ELEMENTE
+================================================================
+
+For petlja služi za prolazak kroz bilo koju kolekciju:
+liste, stringove, rječnike, skupove i druge iterabilne strukture.
+
+Sintaksa:
+for varijabla in kolekcija:
+    blok koda
+
+Primjer:
+for x in [1, 2, 3]:
+    print(x)
+
+Ispis:
+1
+2
+3
+
+For petlja redom uzima:
+• prvi element → izvrši blok
+• drugi element → izvrši blok
+• treći element → izvrši blok
+… i tako dalje.
+
+Primjer sa stringom:
+for slovo in "Python":
+    print(slovo)
+
+Primjer sa range (najčešći slučaj):
+for i in range(5):
+    print(i)
+
+Rezultat → 0, 1, 2, 3, 4
+
+range(n) generiše brojeve od 0 do n-1.
+
+================================================================
+2. WHILE PETLJA – PONAVLJANJE DOK JE UVJET TRUE
+================================================================
+
+While se koristi kada ne znamo unaprijed koliko puta ćemo ponoviti blok,
+već ponavljanje zavisi od nekog uvjeta.
+
+Sintaksa:
+while uvjet:
+    blok koda
+
+Primjer:
+i = 0
+while i < 5:
+    print(i)
+    i += 1
+
+Ovaj kod povećava brojač sve dok uvjet ostaje True.
+Ako zaboravimo povećati i → nastaje beskonačna petlja.
+
+Primjer – traženje ispravnog unosa:
+unos = ""
+while unos != "da":
+    unos = input("Upiši 'da' za nastavak: ")
+
+================================================================
+3. BREAK I CONTINUE
+================================================================
+
+BREAK prekida petlju u potpunosti.
+
+Primjer:
+for x in range(10):
+    if x == 5:
+        break
+    print(x)
+
+Ispis → 0, 1, 2, 3, 4
+
+Čim x postane 5 → petlja se prekida.
+
+CONTINUE preskače trenutnu iteraciju i nastavlja sa sljedećom.
+
+Primjer:
+for x in range(5):
+    if x == 2:
+        continue
+    print(x)
+
+Ispis → 0, 1, 3, 4
+(2 je preskočen)
+
+================================================================
+4. KORIŠTENJE ELSE U PETLJAMA
+================================================================
+
+Else blok u petljama je dodatna mogućnost koju mnogi zanemare.
+
+For/while → else se izvršava samo ako petlja NIJE prekinuta break-om.
+
+Primjer:
+for x in range(3):
+    print(x)
+else:
+    print("Petlja završila normalno.")
+
+Primjer sa break:
+for x in range(3):
+    if x == 1:
+        break
+else:
+    print("Ovo se neće ispisati.")
+
+================================================================
+5. UOBIČAJENE GREŠKE
+================================================================
+
+• beskonačna while petlja (zaboravljen brojač)
+• pogrešan range (range(1,5) daje 1–4, ne 1–5)
+• break i continue unutar pogrešnog bloka
+• mijenjanje liste dok se iterira (može dati neočekivane rezultate)
+
+================================================================
+SAŽETAK
+================================================================
+
+• for → iteracija kroz elemente
+• while → ponavljanje dok je uvjet True
+• break → prekida petlju
+• continue → preskače trenutnu iteraciju
+• else u petlji → izvršava se samo ako nije pozvan break
+
+Petlje su osnovni alat za obradu podataka, izgradnju algoritama i rad sa strukturama.

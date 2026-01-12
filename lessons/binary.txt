@@ -1,0 +1,72 @@
+Implementacija binarnog pretraživanja u Pythonu:
+
+Binarno pretraživanje (engl. binary search) učinkovit je algoritam za pronalaženje ciljane vrijednosti unutar sortirane liste (polja). 
+Funkcionira tako da se interval pretraživanja više puta prepolovi ("podijeli pa vladaj"), 
+što rezultira brzom vremenskom složenosti od O(log n).
+Algoritam možete implementirati pomoću prilagođene funkcije (iterativno ili rekurzivno) ili upotrijebiti ugrađeni Pythonov modul bisect.
+
+Kako funkcionira binarno pretraživanje:
+1. Algoritam slijedi ove korake na sortiranoj listi:
+2. Pronađite srednji element trenutnog raspona pretraživanja.
+3. Usporedite srednji element s ciljanom vrijednošću.
+4. Ako su jednaki, cilj je pronađen i vraća se njegov indeks.
+5. Ako je cilj manji od srednjeg elementa, pretraživanje se nastavlja u lijevoj polovici liste.
+6. Ako je cilj veći od srednjeg elementa, pretraživanje se nastavlja u desnoj polovici liste.
+
+Ovaj se postupak ponavlja sve dok se cilj ne pronađe ili dok raspon pretraživanja ne postane prazan.
+
+Implementacija u Pythonu:
+1. Korištenje modula bisect (Preporučeno)
+Pythonova standardna biblioteka uključuje modul bisect, 
+koji nudi funkcije za binarno pretraživanje i umetanje stavki u sortiranu listu.
+
+python def:
+
+import bisect
+def binarno_pretrazi_ugradjeno(arr, cilj):
+    # bisect_left pronalazi točku umetanja za 'cilj' kako bi se održao redoslijed sortiranja
+    indeks = bisect.bisect_left(arr, cilj)
+    # Provjerava je li indeks valjan i odgovara li element na tom indeksu cilju
+    if indeks < len(arr) and arr[indeks] == cilj:
+        return indeks
+    else:
+        return -1 # Cilj nije pronađen
+
+# Primjer upotrebe:
+sortirana_lista = [2, 5, 8, 12, 16, 23, 38, 56, 72, 91]
+ciljana_vrijednost = 23
+rezultat = binarno_pretrazi_ugradjeno(sortirana_lista, ciljana_vrijednost)
+
+if rezultat != -1:
+    print(f"Element pronađen na indeksu {rezultat}")
+else:
+    print("Element nije pronađen")
+Pripazite na kôd.
+
+2. Iterativna implementacija
+Ručna implementacija pomoću while petlje učinkovita je i u vremenu i u prostoru.
+
+Python
+
+def binarno_pretrazi_iterativno(arr, cilj):
+    lijevo = 0
+    desno = len(arr) - 1
+
+    while lijevo <= desno:
+        sredina = (lijevo + desno) // 2  # Izračunajte srednji indeks
+
+        if arr[sredina] == cilj:
+            return sredina  # Cilj pronađen
+        elif arr[sredina] < cilj:
+            lijevo = sredina + 1  # Cilj je u desnoj polovici
+        else:
+            desno = sredina - 1 # Cilj je u lijevoj polovici
+
+    return -1  # Cilj nije pronađen
+
+Pripazite na kôd.
+
+Ključne točke
+Prethodno sortirani podaci: Lista mora biti sortirana da bi binarno pretraživanje ispravno radilo.
+Učinkovitost: Mnogo je brže od linearnog pretraživanja za velike skupove podataka zbog svoje O(log n) vremenske složenosti.
+Primjene: Široko se koristi za pretraživanje, ali i za pronalaženje prvog/zadnjeg pojavljivanja elementa, upite raspona i drugo.

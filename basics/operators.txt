@@ -1,0 +1,142 @@
+NASLOV: Operatori
+
+Operatori su simboli ili riječi koje omogućavaju izvođenje računskih, logičkih i usporednih operacija nad vrijednostima.
+Bez operatora ne bismo mogli računati, uspoređivati ili donositi odluke u programu.
+
+Python podržava nekoliko glavnih grupa operatora:
+
+================================================================
+1. ARITMETIČKI OPERATORI (matematičke operacije)
+================================================================
+
++    zbrajanje
+-    oduzimanje
+*    množenje
+/    dijeljenje (uvijek daje float)
+/ /  cijelobrojno dijeljenje (zaokružuje prema dolje)
+%    moduo – ostatak pri dijeljenju
+**   potenciranje (stepenovanje)
+
+Primjeri:
+a = 10
+b = 3
+
+print(a + b)   # 13
+print(a / b)   # 3.3333...
+print(a // b)  # 3
+print(a % b)   # 1
+print(2 ** 5)  # 32
+
+Cjelobrojno dijeljenje je posebno važno kod algoritama gdje treba dobiti “grubu” vrijednost,
+npr. kod indeksiranja ili rada s petljama.
+
+================================================================
+2. OPERATORI USPOREDBE (vraćaju True/False)
+================================================================
+
+==    jednako
+!=    nije jednako
+<     manje od
+>     veće od
+<=    manje ili jednako
+>=    veće ili jednako
+
+Primjeri:
+x = 7
+
+print(x == 7)   # True
+print(x != 5)   # True
+print(x < 10)   # True
+print(x >= 7)   # True
+
+Ovi operatori se koriste u if, while i for petljama kako bi se donosile odluke.
+
+================================================================
+3. LOGIČKI OPERATORI (kombinovanje uvjeta)
+================================================================
+
+and     oba uvjeta moraju biti True
+or      barem jedan uvjet mora biti True
+not     negacija (okreće True u False i obrnuto)
+
+Primjer:
+x = 8
+
+if x > 5 and x < 10:
+    print("U rasponu 5–10")
+
+Ako jedan uvjet padne kod AND → cijeli izraz je False.
+Ako jedan uvjet prođe kod OR → cijeli izraz je True.
+
+NOT primjer:
+logged = False
+if not logged:
+    print("Prijava potrebna")
+
+================================================================
+4. PRIORITET OPERATORA
+================================================================
+
+Python prvo izvršava operatore višeg prioriteta (kao u matematici):
+
+1) **     (potenciranje)
+2) *, /, //, %   (množenje i dijeljenje)
+3) +, -          (zbrajanje, oduzimanje)
+4) usporedni operatori (==, <, ...)
+5) not
+6) and
+7) or
+
+Za promjenu redoslijeda, koriste se zagrade:
+
+(2 + 3) * 4    # daje 20, a ne 14
+
+================================================================
+5. KOMBINIRANI OPERATORI (skraćeno pisanje)
+================================================================
+
+x = 10
+x += 5   # x = x + 5
+x -= 2   # x = x - 2
+x *= 3   # x = x * 3
+x //= 2  # x = x // 2
+
+Ovo se često koristi u brojačima, petljama i akumulacijama.
+
+================================================================
+6. POSEBNOSTI U PYTHONU
+================================================================
+
+Python dopušta usporedbu različitih tipova samo ako ima logičkog smisla.
+
+Primjer koji radi:
+"abc" == "abc"     # True
+[1,2] == [1,2]     # True (liste se uspoređuju po elementima)
+
+Primjeri koji ne rade:
+"5" > 3            # Greška – neusporedive vrste
+None == 0          # False, None označava “bez vrijednosti”
+
+================================================================
+7. KOMBINIRANI UVJETI U PRAKSI
+================================================================
+
+Primjer više uvjeta:
+godine = 25
+prolaz = True
+
+if (godine >= 18 and godine <= 65) and prolaz:
+    print("Kandidat je prihvaćen.")
+
+Ovo je izuzetno važno kod filtriranja podataka i logičke kontrole u aplikacijama.
+
+================================================================
+SAŽETAK
+================================================================
+
+• Operatori povezuju i obrađuju vrijednosti.
+• Aritmetički operatori vrše matematičke operacije.
+• Usporedni operatori vraćaju True/False.
+• Logički operatori kombinuju uvjete.
+• Operatorima se upravlja tokom petlji, if uvjeta, algoritama i proračuna.
+• Prioritet operatora je važan — zagrade mijenjaju redoslijed izvršavanja.

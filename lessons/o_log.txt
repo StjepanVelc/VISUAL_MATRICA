@@ -1,0 +1,52 @@
+Što je Heatmap (Toplinska karta)?
+
+Heatmap (u prijevodu: toplinska karta) je moćna metoda vizualizacije koja prikazuje numeričke podatke iz matrice ili 
+tablice kao sliku kodiranu bojama, umjesto kao puke brojeve.
+Ova tehnika omogućuje korisniku da na prvi pogled uoči obrasce, varijacije i odnose unutar velikog skupa podataka.
+
+Ključne karakteristike i definicije:
+Matrica kao platno: Heatmap uzima dvodimenzionalnu matricu podataka (npr. tablicu s recima i stupcima). 
+Svaka ćelija u toj matrici postaje jedan piksel ili blok na slici.
+
+Boja = Vrijednost: Intenzitet ili nijansa boje u svakoj ćeliji izravno odgovara numeričkoj vrijednosti te ćelije.
+Tople boje (crvena, narančasta, žuta) obično predstavljaju visoke vrijednosti (visok intenzitet, "vruće").
+Hladne boje (plava, zelena, ljubičasta) obično predstavljaju niske vrijednosti ("hladno").
+Može se koristiti i jednobojna skala (npr. od svijetle do tamnoplave), gdje tamnija nijansa znači višu vrijednost.
+Intuitivna percepcija: Ljudski mozak puno brže procesuira razlike u boji i vizualne obrasce nego duge popise brojeva. 
+Heatmap pretvara apstraktne brojeve u razumljivu sliku.
+
+Primjene Heatmapa:
+Zbog svoje učinkovitosti, heatmape se koriste u raznim područjima:
+Statistika i analiza podataka: Brzo uočavanje korelacija između različitih varijabli.
+Neuralne mreže: Vizualizacija težina (engl. weights) unutar slojeva mreže ili prikaz aktivacijskih mapa (što mreža "vidi").
+Web analitika: Prikazivanje područja na web stranici koja korisnici najviše klikaju ili gledaju (analiza ponašanja korisnika).
+Biologija: Analiza ekspresije gena.
+3D Grafika/Fizika: Prikaz mapa visine (engl. heightmaps) ili distribucije temperature/pritiska.
+Implementacija u Pythonu (Vizualizacija)
+Za generiranje slike heatmapa u Pythonu najčešće se koriste biblioteke Matplotlib i Seaborn. Ovo je kod koji generira vizualni prikaz matrice koju ste ranije množili:
+
+Python
+
+import numpy as np
+import seaborn as sns
+import matplotlib.pyplot as plt
+
+# Primjer matrice podataka (koristimo rezultat prethodnog množenja)
+# Matrica korelacije ili slično
+podaci = np.array([
+    [, , ],
+    [, , ],
+    [, , ]
+])
+
+# Stvaranje heatmap vizualizacije
+plt.figure(figsize=(, )) # Postavlja veličinu slike
+sns.heatmap(podaci, annot=True, cmap='viridis', fmt=".1f", linewidths=.5)
+
+# Dodavanje naslova i oznaka osi
+plt.title('Primjer Heatmap Vizualizacije Matrice')
+plt.xlabel('Stupci')
+plt.ylabel('Redci')
+
+# Prikazivanje grafa
+plt.show()

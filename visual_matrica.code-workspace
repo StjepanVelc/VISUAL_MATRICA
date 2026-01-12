@@ -1,0 +1,13 @@
+{
+    "folders": [
+        {
+            "path": "."
+        }
+    ],
+    "settings": {
+        "python.analysis.extraPaths": [
+            "./"
+        ],
+        "python.defaultInterpreterPath": "venv/Scripts/python.exe"
+    }
+}

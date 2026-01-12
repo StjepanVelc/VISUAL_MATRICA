@@ -1,0 +1,107 @@
+NASLOV: Ulaz i izlaz (Input & Output u Pythonu)
+
+Ulaz i izlaz su temelj komunikacije između korisnika i programa.
+Da bi računar znao šta treba uraditi, korisnik mora unijeti podatke.
+A da bi korisnik vidio rezultat, program mora nešto ispisati.
+
+U Pythonu se ovo ostvaruje pomoću dvije osnovne funkcije:
+
+- input() – prima podatke od korisnika
+- print() – prikazuje podatke na ekranu
+
+Bez ove dvije funkcije, program ne može imati interakciju s korisnikom.
+
+------------------------------------------------------------
+1. INPUT — unos od korisnika
+------------------------------------------------------------
+
+input() je funkcija koja pauzira program i čeka da korisnik unese podatke.
+
+Primjer:
+ime = input("Unesi ime: ")
+
+Kada korisnik nešto upiše i pritisne Enter:
+- vrijednost ulazi u program kao string
+- sprema se u varijablu ime
+
+Zašto je input uvijek string?
+Python ne zna da li korisnik želi unijeti broj, decimalu, tekst ili simbol.
+Zato se sve čuva kao tekst, i tek onda po potrebi pretvara:
+
+broj = int(input("Unesi broj: "))
+decimalni = float(input("Unesi decimalni broj: "))
+
+Ako korisnik upiše “abc” u int(), program će baciti grešku.
+Zato se često koristi try/except – o tome kasnije.
+
+------------------------------------------------------------
+2. OUTPUT — ispis podataka
+------------------------------------------------------------
+
+print() je funkcija koja prikazuje poruke i rezultate.
+
+Primjer:
+print("Pozdrav", ime)
+
+print može prikazati:
+- tekst
+- varijable
+- izraze
+- cijele nizove i strukture podataka
+
+print automatski ubacuje novi red nakon ispisa.
+
+------------------------------------------------------------
+3. Formatiranje ispisa (f-string)
+------------------------------------------------------------
+
+f-string je najmoderniji i najjasniji način da ubacimo vrijednosti u tekst.
+
+Primjer:
+x = 42
+print(f"Broj je: {x}")
+
+Python unutar vitičastih zagrada izvrši izraz i ubaci rezultat.
+
+Možemo ubacivati što god poželimo:
+print(f"2 + 2 = {2 + 2}")
+print(f"Dužina tvog imena je {len(ime)} slova.")
+
+F-string je najbolji način za formatiranje ispisa.
+
+------------------------------------------------------------
+4. Ulaz i izlaz u praksi
+------------------------------------------------------------
+
+Primjer 1 – pozdrav:
+ime = input("Kako se zoveš? ")
+print(f"Drago mi je, {ime}!")
+
+Primjer 2 – sabiranje brojeva:
+a = int(input("Unesi prvi broj: "))
+b = int(input("Unesi drugi broj: "))
+print(f"Zbir je: {a + b}")
+
+Primjer 3 – provjera lozinke:
+lozinka = input("Unesi lozinku: ")
+if lozinka == "admin":
+    print("Pristup omogućen.")
+else:
+    print("Pogrešna lozinka!")
+
+Primjer 4 – unos u petlji:
+while True:
+    unos = input("Komanda (stop za kraj): ")
+    if unos.lower() == "stop":
+        print("Program završava.")
+        break
+    print(f"Unio si: {unos}")
+
+------------------------------------------------------------
+5. Šta se događa iza kulisa?
+------------------------------------------------------------
+
+input():
+- pauzira program
+- prikaže poruku ako je data
+- čeka da korisnik nešto upiše

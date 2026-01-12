@@ -1,0 +1,202 @@
+NASLOV: Klase (class)
+
+Klasa je šablon (model) prema kojem se kreiraju objekti.
+Objekt je konkretan primjerak klase, sa svojim podacima i ponašanjem.
+
+Programiranje koje koristi klase zove se objektno orijentirano programiranje (OOP).
+OOP je način organizacije programa koji pomaže strukturi, fleksibilnosti i ponovnoj upotrebi koda.
+
+================================================================
+1. ŠTA JE KLASA?
+================================================================
+
+Klasa definiše:
+• koje podatke objekt ima (atributi)
+• koje funkcije objekt može koristiti (metode)
+
+Primjer:
+class Auto:
+    def __init__(self, marka, godina):
+        self.marka = marka
+        self.godina = godina
+
+    def info(self):
+        print(self.marka, self.godina)
+
+moj_auto = Auto("BMW", 2012)
+moj_auto.info()
+
+Ovdje:
+• Auto je klasa
+• moj_auto je objekt
+• marka i godina su atributi objekta
+• info() je metoda objekta
+
+================================================================
+2. KONSTRUKTOR – __init__
+================================================================
+
+__init__ je metoda koja se poziva automatski kada se objekt kreira.
+
+Sintaksa:
+def __init__(self, parametri):
+    ...
+
+self predstavlja SAM objekt koji se stvara.
+Sve što želite da objekt pamti (atributi) piše se kao:
+self.neki_atribut = vrijednost
+
+Primjer:
+class Osoba:
+    def __init__(self, ime, godine):
+        self.ime = ime
+        self.godine = godine
+
+o = Osoba("Ana", 25)
+
+================================================================
+3. METODE – FUNKCIJE UNUTAR KLASE
+================================================================
+
+Metode su funkcije koje pripadaju objektu.
+One koriste podatke iz self.
+
+Primjer:
+class Krug:
+    def __init__(self, r):
+        self.r = r
+    
+    def povrsina(self):
+        return 3.14 * self.r * self.r
+
+k = Krug(5)
+print(k.povrsina())
+
+Metoda povrsina koristi atribut r koji pripada objektu k.
+
+================================================================
+4. OBJEKTI – INSTANCIJE KLASE
+================================================================
+
+Objekt je konkretna realizacija klase.
+
+Primjer:
+auto1 = Auto("Audi", 2019)
+auto2 = Auto("Mercedes", 2020)
+
+auto1 i auto2 su dva različita objekta:
+– imaju svoju marku
+– svoju godinu
+– svoje stanje
+– ali obje pripadaju klasi Auto
+
+================================================================
+5. ATRIBUTI OBJEKTA
+================================================================
+
+Atributi su podaci povezani s objektom.
+
+Primjer:
+class Racun:
+    def __init__(self, broj, stanje):
+        self.broj = broj
+        self.stanje = stanje
+
+r = Racun("123-456", 1500)
+print(r.stanje)
+
+Možemo ih i naknadno mijenjati:
+r.stanje = 2000
+
+================================================================
+6. KLASNE NASPRAM OBJEKTNIH ATRIBUTA
+================================================================
+
+Objektni atributi:
+• pripadaju pojedinačnom objektu
+• self.atribut
+
+Klasni atributi:
+• dijele se među svim objektima klase
+
+Primjer:
+class Korisnik:
+    tip = "standard"     # klasni atribut
+
+    def __init__(self, ime):
+        self.ime = ime   # objektni atribut
+
+k1 = Korisnik("Ivan")
+k2 = Korisnik("Ana")
+
+print(k1.tip)   # standard
+print(k2.tip)   # standard
+
+Promjena klasnog atributa reflektuje se na sve instance.
+
+================================================================
+7. ENKAPSULACIJA (skrivanje podataka)
+================================================================
+
+Python koristi dogovor, a ne strogu zaštitu.
+Privatni atribut se označava sa:
+
+self._atribut    (zaštićen – samo dogovor)
+self.__atribut   (privatno – name mangling)
+
+Primjer:
+class Banka:
+    def __init__(self, stanje):
+        self.__stanje = stanje
+
+    def prikazi(self):
+        print(self.__stanje)
+
+================================================================
+8. POSEBNE (MAGIČNE) METODE
+================================================================
+
+Python klase mogu imati specijalne metode koje počinju i završavaju sa __.
+
+Najvažnije:
+__init__   – konstruktor
+__str__    – prikaz objekta kao tekst
+__len__    – dužina objekta
+__add__    – sabiranje objekata
+
+Primjer:
+class Osoba:
+    def __init__(self, ime):
+        self.ime = ime
+    
+    def __str__(self):
+        return f"Osoba: {self.ime}"
+
+print( Osoba("Marko") )
+
+================================================================
+9. ZAŠTO SE KORISTE KLASE?
+================================================================
+
+Klase omogućavaju:
+• organizovan kod
+• ponovnu upotrebu
+• jasnu strukturu
+• opisivanje realnog svijeta
+• rad sa kompleksnim sistemima
+• jednostavno proširenje programa
+
+Sve velike aplikacije danas koriste OOP.
+
+================================================================
+SAŽETAK
+================================================================
+
+• class definiše novi tip objekta  
+• objekt je instanca klase  
+• __init__ je konstruktor – pokreće se pri kreiranju objekta  
+• self predstavlja objekt  
+• metode su funkcije unutar klase  
+• atributi čuvaju stanje objekta  
+
+Klase čine programe modularnim, jasnim i moćnim.

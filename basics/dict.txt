@@ -1,0 +1,138 @@
+NASLOV: Rječnici (dict)
+
+Rječnik je kolekcija podataka u obliku parova:
+ključ → vrijednost.
+
+Za razliku od lista koje koriste indeks (0,1,2...), rječnici koriste ključeve,
+koji mogu biti stringovi, brojevi ili tuple.
+
+Rječnici su izuzetno moćni i koriste se u gotovo svim Python aplikacijama,
+od API-ja, JSON podataka, baza, konfiguracija, pa do mašinskog učenja.
+
+================================================================
+1. KREIRANJE RJEČNIKA
+================================================================
+
+prazan = {}
+osoba = {"ime": "Ana", "godine": 25}
+
+Rječnik se sastoji od:
+"ključ": vrijednost
+
+Primjeri:
+student = {
+    "ime": "Marko",
+    "godine": 22,
+    "prosjek": 8.5
+}
+
+================================================================
+2. PRISTUP VRIJEDNOSTIMA
+================================================================
+
+print(student["ime"])     # Marko
+print(student["godine"])  # 22
+
+Ako ključ ne postoji → KeyError.
+
+Sigurniji pristup:
+print(student.get("visina"))  # None (nema greške)
+
+================================================================
+3. MIJENJANJE I DODAVANJE
+================================================================
+
+Dodavanje novog ključa:
+student["grad"] = "Mostar"
+
+Mijenjanje postojeće vrijednosti:
+student["prosjek"] = 9.3
+
+================================================================
+4. BRISANJE VRIJEDNOSTI
+================================================================
+
+del student["godine"]
+value = student.pop("ime")      # vraća vrijednost i briše ključ
+student.clear()                 # briše sve
+
+================================================================
+5. ITERACIJA KROZ RJEČNIK
+================================================================
+
+for ključ in student:
+    print(ključ)
+
+for vrijednost in student.values():
+    print(vrijednost)
+
+for ključ, vrijednost in student.items():
+    print(ključ, vrijednost)
+
+================================================================
+6. PROVJERA POSTOJANJA KLJUČA
+================================================================
+
+"ime" in student       # True
+"visina" in student    # False
+
+================================================================
+7. NESTED DICTIONARIES (rječnik unutar rječnika)
+================================================================
+
+prijava = {
+    "korisnik": {
+        "ime": "Ivan",
+        "rola": "admin"
+    },
+    "status": True
+}
+
+print(prijava["korisnik"]["rola"])
+
+Ovo je osnova za rad sa JSON podacima.
+
+================================================================
+8. PRAKTIČNE METODE
+================================================================
+
+student.keys()       # svi ključevi
+student.values()     # sve vrijednosti
+student.items()      # parovi (ključ, vrijednost)
+
+Kopiranje:
+nova = student.copy()
+
+Spajanje:
+a = {"x": 1}
+b = {"y": 2}
+a.update(b)
+
+================================================================
+9. ZAŠTO SU RJEČNICI VAŽNI?
+================================================================
+
+Rječnici služe kao:
+• osnovna struktura za JSON podatke  
+• baza za konfiguracije  
+• dinamičko skladištenje podataka  
+• super brza pretraga ključeva  
+• jedan od najefikasnijih tipova u Pythonu  
+
+Koriste se u:
+– API komunikaciji  
+– backend aplikacijama  
+– bazama podataka  
+– Machine Learning modelima  
+– čuvanju korisničkih podataka  
+
+================================================================
+SAŽETAK
+================================================================
+
+• dict = kolekcija parova ključ → vrijednost  
+• pristup vrijednostima preko ključa  
+• lako dodavanje, mijenjanje i brisanje  
+• items(), keys(), values() – osnovne metode  
+• podržava ugniježđene strukture  
+• ključni tip podataka za rad s realnim aplikacijama

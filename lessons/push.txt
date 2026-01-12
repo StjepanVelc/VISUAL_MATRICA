@@ -1,0 +1,46 @@
+NASLOV: Push Operacija
+
+Push (append) je operacija koja dodaje novi element na kraj liste.
+
+U Pythonu se izvodi pomoću metode:
+lista.append(element)
+
+Primjer:
+lista = [1, 2, 3]
+lista.append(4)
+
+Rezultat:
+[1, 2, 3, 4]
+
+-----------------------------------------------------
+
+ZA ŠTA SLUŽI PUSH?
+
+Push se koristi kad želimo:
+• proširiti listu novim elementima  
+• dinamički dodavati podatke  
+• graditi složenije strukture podataka  
+
+U algoritmima push je osnovna operacija za izgradnju struktura kao što su:
+• stack (stek) – elementi se dodaju na vrh
+• queue (red) – elementi ulaze na kraj reda
+
+-----------------------------------------------------
+
+VAŽNA NAPOMENA
+
+Lista u Pythonu je dinamička:
+• automatski raste kada se koristi append  
+• nije potrebno unaprijed deklarirati veličinu liste  
+
+Push je jedna od najbržih list operacija (O(1) u prosjeku).
+
+-----------------------------------------------------
+
+SAŽETAK
+
+• Push = dodavanje elementa na kraj liste  
+• Python metoda: append()  
+• Temelj struktura poput stack-a i queue-a  
+• Brza i efikasna operacija  
+

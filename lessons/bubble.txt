@@ -1,0 +1,43 @@
+Bubble Sort (Sortiranje mjehurićima) Algoritam
+
+Bubble sort je jednostavan algoritam sortiranja koji uzastopno prolazi kroz listu, 
+uspoređuje susjedne elemente i zamjenjuje ih ako su u pogrešnom redoslijedu. 
+Prolasci kroz listu ponavljaju se sve dok nisu potrebne nikakve zamjene, što znači da je lista sortirana. 
+Algoritam je dobio ime po načinu na koji se veći elementi "probijaju" (poput mjehurića) na svoju ispravnu 
+poziciju na kraju liste tijekom svakog prolaza.
+
+Ključne značajke:
+Jednostavan za razumijevanje i implementaciju (često se koristi u edukativne svrhe).
+Neučinkovit za velike skupove podataka zbog vremenske složenosti od O(n²) u prosječnom i najgorem slučaju.
+Radi "na mjestu" (in-place), što znači da sortira podatke unutar izvorne liste bez potrebe za značajnom dodatnom memorijom (O(1) 
+složenost prostora).
+
+"Bubble sort" je algoritam sortiranja, a ne pretraživanja, 
+koji služi za uređivanje elemenata u listi, a ne za pronalaženje određenog elementa.
+
+Python
+
+def bubble_sort(arr):
+    n = len(arr)
+    # Prolazimo kroz sve elemente polja (liste)
+    for i in range(n):
+        # Pratimo jesu li napravljene zamjene radi optimizacije (prekidamo ako je lista sortirana ranije)
+        zamijenjeno = False
+
+        # Zadnjih i elemenata je već na svom mjestu (sortirano)
+        for j in range(0, n - i - 1):
+            # Uspoređujemo susjedne elemente
+            if arr[j] > arr[j+1]:
+                # Zamijenimo ih ako su u pogrešnom redoslijedu
+                arr[j], arr[j+1] = arr[j+1], arr[j]
+                zamijenjeno = True
+        
+        # Ako u unutarnjoj petlji nije bilo zamjena, lista je već sortirana i možemo prekinuti
+        if not zamijenjeno:
+            break
+    return arr
+
+# Primjer upotrebe:
+moja_lista = 
+sortirana_lista = bubble_sort(moja_lista)
+print(f"Sortirana lista: {sortirana_lista}")

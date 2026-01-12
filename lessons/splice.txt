@@ -1,0 +1,46 @@
+NASLOV: Splice Operacija
+
+Splice uklanja, zamjenjuje ili umeće elemente
+na određenom rasponu liste.
+
+U Pythonu se radi pomoću slice assignment-a:
+
+lista[start:end] = nova_lista
+
+Primjer – zamjena:
+lista = [1, 2, 3, 4, 5]
+lista[1:4] = [20, 30]
+Rezultat:
+[1, 20, 30, 5]
+
+Primjer – brisanje:
+lista[2:5] = []
+Rezultat:
+[1, 20]
+
+Primjer – umetanje:
+lista[1:1] = [100, 200]
+Rezultat:
+[1, 100, 200, 20]
+
+-----------------------------------------------------
+
+ZA ŠTA SLUŽI SPLICE?
+
+Splice je snažna operacija za:
+• uređivanje dijela liste  
+• brisanje raspona elemenata  
+• zamjenu starog niza novim  
+• umetanje elemenata na željenu poziciju  
+• transformaciju liste bez korištenja petlji  
+
+Python splice je fleksibilniji nego u mnogim drugim jezicima.
+
+-----------------------------------------------------
+
+SAŽETAK
+
+• Splice = izmjena dijela liste  
+• Radi se pomoću slice assignment-a  
+• Može: brisati, mijenjati, umetati  
+• Vrlo moćan alat za manipulaciju listama  

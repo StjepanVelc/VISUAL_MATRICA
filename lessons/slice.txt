@@ -1,0 +1,45 @@
+NASLOV: Slice Operacija
+
+Slice vraća dio liste koristeći notaciju:
+lista[start:end]
+
+Start → indeks od kojeg počinje podlista  
+End → indeks prije kojeg se podlista završava (ne uključuje ga)
+
+Primjer:
+lista = [10, 20, 30, 40, 50]
+podlista = lista[1:4]
+
+Rezultat:
+[20, 30, 40]
+
+-----------------------------------------------------
+
+ZA ŠTA SLUŽI SLICE?
+
+Slice je idealan kada želimo:
+• izdvojiti određeni raspon elemenata
+• segmentirati podatke
+• napraviti podlistu
+• kopirati dio liste
+• analizirati pojedine sekcije podataka
+
+Slice ne mijenja originalnu listu,
+već vraća novi podniz (kopiju).
+
+-----------------------------------------------------
+
+DODATNE KORISNE FORME:
+
+lista[:end]  → od početka do end  
+lista[start:] → od start do kraja  
+lista[:]      → kopija cijele liste
+
+-----------------------------------------------------
+
+SAŽETAK
+
+• Slice = izdvajanje dijela liste  
+• Notacija: lista[start:end]  
+• Ne mijenja originalnu listu  
+• Idealan za segmentaciju podataka  

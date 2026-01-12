@@ -1,0 +1,98 @@
+MATRICE
+
+Matrica je dvodimenzionalni niz brojeva — kao tablica sastavljena od redova i stupaca.
+
+Primjer matrice:
+[ 1  2  3 ]
+[ 4  5  6 ]
+
+Ovo je matrica s 2 reda i 3 stupca → kaže se da je 2×3 matrica.
+
+-----------------------------------------------------
+
+ELEMENT MATRICE
+
+Element matrice označava se kao a(i,j)
+
+i → broj reda
+j → broj stupca
+
+Primjer: a(2,3) = element u drugom redu i trećem stupcu.
+
+-----------------------------------------------------
+
+VRSTE MATRICA
+
+Kvadratna matrica:
+broj redova = broj stupaca
+
+Nul-matrica:
+svi elementi su nule
+
+Jedinična matrica (I):
+jedinice na glavnoj dijagonali, ostalo nule
+
+Primjer jedinične matrice:
+[ 1  0 ]
+[ 0  1 ]
+
+-----------------------------------------------------
+
+ZBRAJANJE MATRICA
+
+Matrice se mogu zbrajati samo ako su istih dimenzija.
+Zbrajamo element po element.
+
+Primjer:
+[1 2] + [5 6] = [6 8]
+[3 4]   [7 8]   [10 12]
+
+-----------------------------------------------------
+
+MNOŽENJE MATRICA
+
+Matrice se mogu množiti ako:
+broj stupaca prve matrice = broj redova druge matrice
+
+Svaki element rezultata dobije se tako da se množe elementi reda i stupca, pa se sve zbroji.
+
+A (2×3) · B (3×2) = C (2×2)
+
+-----------------------------------------------------
+
+TRANSPONIRANJE MATRICE (Aᵀ)
+
+Transponirana matrica nastaje tako da:
+redovi postanu stupci, a stupci postanu redovi.
+
+Primjer:
+A =
+[ 1  2  3 ]
+[ 4  5  6 ]
+
+Aᵀ =
+[ 1  4 ]
+[ 2  5 ]
+[ 3  6 ]
+
+-----------------------------------------------------
+
+PRIMJER IZ ŽIVOTA (jednostavno objašnjenje)
+
+Matrica je kao:
+- tablica u Excelu
+- raspored sjedenja (redovi i stupci)
+- slika u kompjuteru, svaki piksel ima svoje (i,j) koordinate
+
+Ako znaš čitati tablicu — znaš čitati matricu.
+
+-----------------------------------------------------
+
+SAŽETAK
+
+• Matrica = 2D niz brojeva  
+• Dimenzija: m × n  
+• Zbrajanje → iste dimenzije  
+• Množenje → stupci prve = redovi druge  
+• Transponiranje → redovi ↔ stupci  
+• Posebne matrice: nul-matrica, jedinična, kvadratna

@@ -1,0 +1,164 @@
+NASLOV: Liste (list)
+
+Lista je najčešća i najfleksibilnija struktura podataka u Pythonu.
+Može sadržavati bilo koju vrstu podataka: brojeve, stringove, objekte, pa čak i druge liste.
+Liste su promjenjive (mutable), što znači da se mogu mijenjati nakon kreiranja.
+
+================================================================
+1. KREIRANJE LISTE
+================================================================
+
+lista = [1, 2, 3]
+imena = ["Ana", "Marko", "Petar"]
+mjesovita = [10, "tekst", 3.14, True]
+
+Prazna lista:
+prazna = []
+
+Python omogućava automatsko proširenje — nije potrebno unaprijed definisati veličinu.
+
+================================================================
+2. PRISTUP ELEMENTIMA (INDEKSIRANJE)
+================================================================
+
+Lista koristi indeksiranje počevši od 0.
+
+primjer:
+brojevi = [10, 20, 30, 40]
+print(brojevi[0])   # 10
+print(brojevi[3])   # 40
+
+Negativno indeksiranje:
+print(brojevi[-1])  # 40   (posljednji element)
+print(brojevi[-2])  # 30
+
+================================================================
+3. MIJENJANJE ELEMENATA
+================================================================
+
+Liste su promjenjive:
+
+brojevi[1] = 99
+print(brojevi)  # [10, 99, 30, 40]
+
+Može se mijenjati više elemenata odjednom koristeći slice.
+
+================================================================
+4. SLICE (DIO LISTE)
+================================================================
+
+Sintaksa:
+lista[start:end]   → elementi od start do end-1
+
+primjer:
+slova = ["a", "b", "c", "d", "e"]
+print(slova[1:4])   # ['b', 'c', 'd']
+
+Preskakanje koraka:
+print(slova[0:5:2])   # ['a', 'c', 'e']
+
+Preslikavanje cijele liste:
+nova = slova[:]
+
+================================================================
+5. DODAVANJE ELEMENATA
+================================================================
+
+append() – dodaje na kraj:
+lista.append(50)
+
+insert() – ubacuje na određeni indeks:
+lista.insert(1, "ubaceno")
+
+extend() – dodaje više elemenata odjednom:
+lista.extend([7, 8, 9])
+
+================================================================
+6. BRISANJE ELEMENATA
+================================================================
+
+del lista[indeks]  # briše element
+lista.remove(vrijednost)  # briše prvo pojavljivanje
+lista.pop()  # briše zadnji element i vraća ga
+lista.pop(0) # briše prvi element
+
+Primjer:
+brojevi = [10, 20, 30]
+brojevi.pop()
+# [10, 20]
+
+================================================================
+7. PRETRAŽIVANJE I RAD SA LISTOM
+================================================================
+
+if 30 in brojevi:
+    print("Postoji!")
+
+len(lista) → broj elemenata  
+max(lista), min(lista) → najveći/najmanji element (ako su svi brojevi)  
+sum(lista) → zbir brojeva  
+lista.count(x) → koliko puta se pojavljuje  
+lista.index(x) → pozicija vrijednosti  
+
+================================================================
+8. SORTIRANJE LISTE
+================================================================
+
+Dva načina:
+
+lista.sort()  # sortira listu na mjestu
+sorted(lista) # vraća novu sortiranu listu, ne mijenja original
+
+Primjer:
+brojevi = [3, 1, 5, 2]
+brojevi.sort()
+print(brojevi)  # [1, 2, 3, 5]
+
+Sortiranje obrnutim redom:
+brojevi.sort(reverse=True)
+
+================================================================
+9. LISTE UNUTAR LISTA (2D LISTE)
+================================================================
+
+matrica = [
+    [1, 2],
+    [3, 4],
+]
+
+print(matrica[1][0])  # 3
+
+Koriste se u matematici, igrama, grafovima, algoritmima pretrage itd.
+
+================================================================
+10. ITERACIJA KROZ LISTU
+================================================================
+
+for element in lista:
+    print(element)
+
+with index:
+for i, element in enumerate(lista):
+    print(i, element)
+
+================================================================
+11. ZAŠTO SU LISTE VAŽNE?
+================================================================
+
+• koriste se u skoro svakom algoritmu  
+• fleksibilne su i jednostavne  
+• podržavaju dinamičko dodavanje i brisanje  
+• omogućavaju rad sa velikim skupovima podataka  
+• ključne su u mašinskom učenju, vizualizacijama, matematici  
+
+================================================================
+SAŽETAK
+================================================================
+
+• lista = kolekcija podataka  
+• indeksiranje počinje od 0  
+• liste se mogu mijenjati (mutable)  
+• append, insert, pop, remove – osnovne operacije  
+• slice vraća dio liste  
+• sort() i sorted() sortiraju podatke  
+• liste su temelj mnogih algoritama

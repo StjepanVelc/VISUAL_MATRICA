@@ -1,0 +1,93 @@
+Množenje matrica je temelj linearne algebre.
+
+1. Definicija i preduvjeti Da bi se dvije matrice, A i B, mogle pomnožiti, 
+broj stupaca (engl. columns) prve matrice (A) mora biti jednak broju redaka (engl. rows) druge matrice (B). 
+Ako matrica A ima dimenzije \(m\times n\) (m redaka, n stupaca), 
+a matrica B ima dimenzije \(n\times p\) (n redaka, p stupaca), rezultat, matrica C, 
+imat će dimenzije \(m\times p\). 
+
+2. Kako izračunati element rezultantne matrice? 
+Svaki pojedini element \(C_{ij}\) (element na \(i\)-tom retku i \(j\)-tom stupcu rezultantne matrice 
+C) izračunava se kao skalarni produkt (zbroj umnožaka odgovarajućih elemenata) \(i\)-tog retka matrice A i \(j\)-tog stupca 
+matrice B. \(C_{ij}=\sum _{k=1}^{n}A_{ik}\times B_{kj}\)
+
+3. Implementacija u Pythonu Postoje dva glavna načina za množenje matrica u Pythonu: 
+ručna implementacija (koristeći ugniježđene petlje) i 
+korištenje biblioteke NumPy (koja je standard u znanstvenom računanju zbog svoje učinkovitosti). 
+
+A) Ručna implementacija (pomoću petlji) Ovaj pristup jasno prikazuje kako algoritam radi "ispod haube". 
+pythondef pomnozi_matrice(A, B):
+
+    """
+    Množi dvije matrice A i B koristeći osnovne Python petlje.
+    """
+    
+    # Dohvaćanje dimenzija
+    redci_A = len(A)
+    stupci_A = len(A[0])
+    redci_B = len(B)
+    stupci_B = len(B[0])
+
+    # PROVJERA PREDUVJETA:
+    if stupci_A != redci_B:
+        raise ValueError("Broj stupaca matrice A mora biti jednak broju redaka matrice B.")
+
+    # Inicijalizacija rezultantne matrice C nulama (dimenzija redci_A x stupci_B)
+    C = [[0 for _ in range(stupci_B)] for _ in range(redci_A)]
+
+    # Glavne petlje za izračunavanje C[i][j]
+    for i in range(redci_A):  # Iteracija kroz retke matrice A
+        for j in range(stupci_B):  # Iteracija kroz stupce matrice B
+            for k in range(stupci_A):  # Iteracija za skalarni produkt (stupci A / redci B)
+                C[i][j] += A[i][k] * B[k][j]
+
+    return C
+
+# Primjer upotrebe:
+matrica_A = [
+    [1, 2, 3],
+    [4, 5, 6]
+] # Dimenzija 2x3
+
+matrica_B = [
+    [7, 8],
+    [9, 10],
+    [11, 12]
+] # Dimenzija 3x2
+
+rezultat = pomnozi_matrice(matrica_A, matrica_B)
+
+print("Matrica A:", matrica_A)
+print("Matrica B:", matrica_B)
+print("Rezultat (C, dimenzija 2x2):", rezultat)
+# Očekivani rezultat: [[58, 64], [139, 154]]
+B) Korištenje biblioteke NumPy (Preporučeni način) U profesionalnom razvoju i znanstvenom računanju, 
+NumPy se koristi jer su njegove operacije optimizirane (pisane u C-u) i mnogo brže od standardnih Python petlji. 
+
+Prvo morate instalirati NumPy: bashpip install numpy
+
+Zatim koristite kod: pythonimport numpy as np
+
+# Definiranje matrica kao NumPy polja (array)
+A_np = np.array([
+    [1, 2, 3],
+    [4, 5, 6]
+])
+
+B_np = np.array([
+    [7, 8],
+    [9, 10],
+    [11, 12]
+])
+
+# Množenje matrica u NumPy-u:
+# Možete koristiti operator '@' (od Pythona 3.5 nadalje) 
+# ili funkciju np.dot()
+C_np = A_np @ B_np
+# Alternativno: C_np = np.dot(A_np, B_np)
+
+print("\n--- Korištenje NumPy biblioteke ---")
+print("Matrica A:\n", A_np)
+print("Matrica B:\n", B_np)
+print("Rezultat (C):\n", C_np)
+Pripazite na kôd.

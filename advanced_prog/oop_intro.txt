@@ -1,0 +1,72 @@
+NASLOV: Uvod u Napredni OOP (Object-Oriented Programming)
+
+U naprednom objektno orijentisanom programiranju fokus nije više na tome
+"šta je klasa i šta je objekat", nego KAKO i ZAŠTO gradimo sistem
+koji se sastoji od više povezanih objekata.
+
+OOP nam omogućava:
+- modeliranje realnih sistema
+- organizaciju kompleksnog koda
+- ponovnu upotrebu (reusability)
+- enkapsulaciju i sigurnost podataka
+- jednostavnije održavanje projekta
+
+---------------------------------------------
+KLJUČNE NAPREDNE TEME
+---------------------------------------------
+
+1) Nasljeđivanje (Inheritance)
+   Omogućava jednoj klasi da naslijedi osobine druge klase.
+   Ovo smanjuje dupliranje koda i povećava organizaciju.
+
+2) Polimorfizam (Polymorphism)
+   Različiti objekti mogu imati METODU istog imena,
+   ali različitu implementaciju.
+   Ovo čini kod fleksibilnim i prilagodljivim.
+
+3) Apstraktne klase i interfejsi
+   Definišu strukturu koju klase moraju ispoštovati.
+   Važno u velikim sistemima.
+
+4) Kompozicija (Composition)
+   Umjesto nasljeđivanja, klasa "posjeduje" druge objekte.
+   Često bolja opcija nego inheritance.
+
+---------------------------------------------
+PRIMJER KONCEPTA (Polimorfizam)
+---------------------------------------------
+
+class Zivotinja:
+    def glas(self):
+        pass
+
+class Pas(Zivotinja):
+    def glas(self):
+        return "AV AV!"
+
+class Macka(Zivotinja):
+    def glas(self):
+        return "Mjau!"
+
+def ispisi_glas(zivotinja):
+    print(zivotinja.glas())
+
+ispisi_glas(Pas())     # AV AV!
+ispisi_glas(Macka())   # Mjau!
+
+---------------------------------------------
+ZAKLJUČAK
+---------------------------------------------
+
+Napredni OOP nije u pukom pisanju klasa,
+nego u razumijevanju odnosa IZMEĐU klasa,
+dizajna sistema i pravilima koja pomažu da projekti
+budu čisti i održivi.
+
+U sljedećim lekcijama možeš dodati:
+- Decoratori klasa
+- Context managers
+- Metaklase
+- MRO (method resolution order)
+- Principi SOLID
+- Dependency Injection
